@@ -1,0 +1,7 @@
+
+addProcessor  #mesquite.charMatrices.CompileProcessedMatrices.CompileProcessedMatrices;
+
+tell It;
+  	setOpenAfterward true;
+
+endTell;
