@@ -387,7 +387,8 @@ locie = [
     'WNT10A', 'WRN', 'WT1', 'WWOX', 'XPC', 'ZBTB20', 'ZEB2', 'ZFYVE26',
     'ZNF469']
 
-
+'''locieee= [
+   ]'''
 
 
 
